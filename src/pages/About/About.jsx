@@ -1,6 +1,7 @@
 import aboutImg from "../../assets/images/about.jpg";
 import owner1 from "../../assets/images/gallery/owner11.jpeg";
 import owner2 from "../../assets/images/gallery/owner22.jpeg";
+import owner3 from "../../assets/images/gallery/owner33.jpeg";
 
 const owners = [
   {
@@ -10,6 +11,11 @@ const owners = [
   },
   {
     image: owner2,
+    name: "Aman Faujdar",
+    title: "Managing Director",
+  },
+  {
+    image: owner3,
     name: "Aman Faujdar",
     title: "Managing Director",
   },
