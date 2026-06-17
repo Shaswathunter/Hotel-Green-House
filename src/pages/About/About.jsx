@@ -16,7 +16,7 @@ const owners = [
   },
   {
     image: owner3,
-    name: "Aman Faujdar",
+    name: "Nitesh Chaudhary",
     title: "Managing Director",
   },
 ];
